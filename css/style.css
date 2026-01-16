@@ -1,0 +1,70 @@
+/* global stylling  */
+body {
+  background-image: url(../assets/images/bg-header-mobile.png);
+  background-repeat: no-repeat;
+  text-align: center;
+  font-family: "Bai Jamjuree", sans-serif;
+  margin-bottom: 0;
+}
+ul {
+  list-style-type: none;
+}
+a {
+  color: #000;
+}
+/* ------------------------------------------------------ */
+.hero-btns,
+.download-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  transition: opacity 0.3s ease;
+}
+button:hover {
+  opacity: 0.7;
+  cursor: pointer;
+}
+div.img-wrapper img {
+  width: 100%;
+}
+.green-btn {
+  background-color: hsl(171, 66%, 44%);
+  color: #fff;
+}
+.blue-btn {
+  background-color: hsl(233, 100%, 69%);
+  color: #fff;
+}
+.companies {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.companies img {
+  width: 100px;
+  height: 70px;
+}
+.clipboard-download {
+  margin-bottom: 30px;
+}
+footer {
+  background-color: hsl(201, 11%, 66%);
+  padding: 30px;
+}
+footer ul li {
+  transition: all 0.3s ease;
+}
+footer ul li:hover {
+  cursor: pointer;
+  color: hsl(171, 66%, 44%);
+}
+
+footer .social a:hover {
+  color: hsl(171, 66%, 44%);
+}
